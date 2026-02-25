@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilkort Duel – Wikipedia + NHTSA Merge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Bilkort Duel – Wikipedia + NHTSA</h1>
+  <p class="hint">Vælg biler for Bruger A og Bruger B. Appen henter billede + beskrivelse fra Wikipedia og matcher til NHTSA‑modeldata. Tryk derefter <b>Kæmp!</b></p>
+
+  <div class="selectors">
+    <div class="sel">
+      <h2>Bruger A</h2>
+      <input id="aInput" placeholder="fx: Tesla Model 3" />
+      <button id="aBtn">Vælg</button>
+    </div>
+    <div class="sel">
+      <h2>Bruger B</h2>
+      <input id="bInput" placeholder="fx: BMW i4" />
+      <button id="bBtn">Vælg</button>
+    </div>
+  </div>
+
+  <div class="duel">
+    <div id="cardA" class="side"></div>
+    <div id="cardB" class="side"></div>
+  </div>
+
+  <div class="controls">
+    <button id="fightBtn">KÆMP!</button>
+    <button id="examplesBtn" class="ghost">Indlæs eksempler</button>
+  </div>
+
+  <div id="result"></div>
+
+  <footer>
+    <small>Data: Wikipedia REST (billede + beskrivelse) og NHTSA vPIC (modeldata). Denne demo bruger offentlige endpoints.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
